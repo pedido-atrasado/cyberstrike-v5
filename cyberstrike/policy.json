@@ -1,0 +1,58 @@
+{
+  "allow_linux": [
+    "pwd",
+    "ls",
+    "dir",
+    "cat",
+    "whoami",
+    "git status",
+    "git branch",
+    "git log",
+    "snap list",
+    "snap version"
+  ],
+  "allow_windows": [
+    "Get-Process",
+    "Get-ChildItem",
+    "Get-Location",
+    "Get-Date",
+    "whoami",
+    "Get-Service"
+  ],
+  "needs_approval_patterns": [
+    "(?i)\\bsudo\\b",
+    "(?i)\\brun-as\\b",
+    "(?i)\\bstart-process\\b",
+    "(?i)\\bremove-item\\b",
+    "(?i)\\bdel\\b",
+    "(?i)\\berase\\b",
+    "(?i)\\brm\\s+-rf\\b",
+    "(?i)\\bformat\\b",
+    "(?i)\\breg\\b",
+    "(?i)\\bnetsh\\b",
+    "(?i)\\bsc\\b",
+    "(?i)\\bset-service\\b",
+    "(?i)\\bstop-service\\b",
+    "(?i)\\bnew-localuser\\b",
+    "(?i)\\badd-localgroupmember\\b",
+    "(?i)\\binvoke-expression\\b",
+    "(?i)\\biex\\b",
+    "(?i)\\binvoke-webrequest\\b",
+    "(?i)\\biwr\\b",
+    "(?i)\\bcurl\\b",
+    "(?i)\\bwget\\b",
+    "(?i)\\bset-executionpolicy\\b",
+    "(?i)\\bpython\\b",
+    "(?i)\\bpython3\\b",
+    "(?i)\\bnode\\b",
+    "(?i)\\bnpm\\b",
+    "(?i)\\bnpx\\b"
+  ],
+  "blocked_patterns": [
+    "(?i)\\brm\\s+-rf\\s+/",
+    "(?i)\\bformat\\s+[a-z]:",
+    "(?i)\\bshutdown\\b\\s+/?s",
+    "(?i)\\brestart-computer\\b",
+    "(?i)\\bstop-computer\\b"
+  ]
+}

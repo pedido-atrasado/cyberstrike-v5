@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cyberstrike"
+version = "5.0.0"
+description = "Local Cyberstrike bridge for Windows and WSL command routing"
+readme = "cyberstrike/README.md"
+requires-python = ">=3.11"
+
+[project.scripts]
+cyberstrike = "cyberstrike.agent:main"
+cyberstrike-bridge = "cyberstrike.bridge:main"
+
+[tool.setuptools]
+include-package-data = true
+
+[tool.setuptools.packages.find]
+include = ["cyberstrike*"]
+

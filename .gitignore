@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.zip
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+cyberstrike_share/
+cyberstrike v5/
+cyberstrike v5.zip
+cyberstrike_full.zip
+cyberstrike_share.zip
+
